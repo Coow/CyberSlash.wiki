@@ -1,6 +1,6 @@
 # Keeping your __FORK__ up-to-date
 
-So,, you have succesfully made a fork of the main project. Nice.. But there is a tiny problem. Every new change that is added to the main project isnt updated on your fork! And this is a ___SERIOUS ISSUE___! 
+So, you have succesfully made a fork of the main project. Nice.. But there is a tiny problem. Every new change that is added to the main project isnt updated on your fork! And this is a ___SERIOUS ISSUE___! 
 It can cause a lot of merge errors, and other issues. 
 
 ---
