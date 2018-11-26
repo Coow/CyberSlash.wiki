@@ -25,7 +25,7 @@ Too make it as easy we will be using Github Desktop. This is a free GUI version 
     - Check that Unity and Github Desktop is "looking" at the same path
     - Check that GitHub Desktop has the right repository selected
     - That you actually saved in Unity
-    - Anything else, consult @Cow#8079 via [Discord](https://discord.gg/ca7bAHM)
+    - Anything else, consult @Cow#8079 via [Discord](https://discord.gg/hxcJsXu)
 3. In the ___SUMMARY___ input box, type a quick summary of your change, addition, or what you have done. This field is required. (If you want to type a more detailed explination. That goes in description) Now click __Commit to master__.
 4. ___OPTIONAL___ Your commit has now been made, but it has yet too be uploaded too GitHub. If you just wanted make this change for yourself, and not upload and make a PULL REQUEST too the official repository. Click Push Origin, or go under REPOSITORY > PUSH.
 5. Too make a __PULL REQUEST__ go under ___BRANCH > CREATE PULL REQUEST___, if you havent done step 4, you will get a box.  Click **Push commit**. You will now be redirected to a website (Comparing Changes) If you would like to review your change, you can go through the changes here. Hopefully you wont get an error. And if all went well, it should say: Able to merge!
