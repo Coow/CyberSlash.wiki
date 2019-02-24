@@ -18,7 +18,7 @@ Too make it as easy we will be using Github Desktop. This is a free GUI version 
 7. In GitHub Dekstop, under ___FILE > CLONE REPOSITORY___. Go under the tab "GitHub.com" and find: "%username%/cows-hacknslash" (If you want, now is the time to change the **FILE PATH** to where the project is saved on your computer) Click clone. Now it is getting downloaded too your computer.
 8. Now open ___UNITY___ and ___OPEN NEW PROJECT___. Locate where you saved the Repository, and open "**Cows-HackNSlash**" like you normally would. Note that it is 2 folders with almost identical names. The one called "**Cows-HackNSlash**" is the one you should open! (Default path is: C:\Users\%username%\Documents\GitHub\cows-hacknslash\Cows-HackNSlash)
 
-##### Now wasnt that easy?! You have now downloaded, and run the project! From here you can look around in the project, learn from what has been done. Or contribute yourself! But, how would you upload you changed too the repository? Aah, my good sir. Lets do that now!
+Now wasnt that easy?! You have now downloaded, and run the project! From here you can look around in the project, learn from what has been done. Or contribute yourself! But, how would you upload you changed too the repository? Aah, my good sir. Lets do that now!
 
 1. You have done all changes, and read through the ___GUIDELINES___, your code runs without errors, and works as intended. If you HAVEN'T. Shame! Shame! Shame! Please do that first!
 2. Let us open up GitHub Desktop. Select the __**cows-hacknslash**__ repository. Now under changes, you can see... All the changes you have made! You can click on each individual file too see exactly what has been done! Amazing! If there is no changes here, make sure too: 
